@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Inzana — Home</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <h1 class="logo">Inzana</h1>
+    <nav>
+      <ul>
+        <li><a href="#whats-up">What I'm up to</a></li>
+        <li><a href="#blogs">My blogs</a></li>
+        <li><a href="#where-ive-been">Where I've been</a></li>
+        <li><a href="posts/sample-post.html">Sample post</a></li>
+      </ul>
+    </nav>
+    <footer class="owner-note">Read-only for visitors — content added by owner.</footer>
+  </aside>
+
+  <main class="content">
+    <section id="whats-up">
+      <h2>What I'm up to</h2>
+      <p>Short updates go here. Add content by editing the source files.</p>
+    </section>
+
+    <section id="blogs">
+      <h2>My blogs</h2>
+      <p>Collection of posts. Click a post from the sidebar.</p>
+    </section>
+
+    <section id="where-ive-been">
+      <h2>Where I've been</h2>
+      <p>Travel notes and places.</p>
+    </section>
+  </main>
+
+  <div class="now-playing" id="nowPlaying">
+    <div class="np-title">What I'm currently listening to</div>
+    <audio id="audioPlayer" controls>
+      <source src="" type="audio/mpeg">
+      Your browser does not support the audio element.
+    </audio>
+    <div class="np-controls">
+      <input id="audioUrl" placeholder="Paste an mp3 URL here (owner only)" />
+      <button id="setAudio">Set</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
